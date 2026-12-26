@@ -69,7 +69,7 @@ SPI and Wire are included with the Arduino environment.
 
 ## Note
 
-Use placeholder student information in the public source code. Do not publish real student details or RFID card identifiers.
+Use placeholder student information in the source code.
 
 ## Project Category
 
